@@ -1,14 +1,15 @@
 # 🚀 AI Assistant & Command Generator CLI  
 
-A powerful **menu-driven Python Command Line Interface (CLI)** designed to enhance developer productivity and streamline technical documentation.  
-It combines the intelligence of the **Gemini API** for analysis and code generation with a robust local **📚 Recipe Vault** for storing essential shell commands.  
+A powerful *menu-driven Python Command Line Interface (CLI)* designed to enhance developer productivity and streamline technical documentation.  
+It combines the intelligence of the *Gemini API* for analysis and code generation with a robust local *📚 Recipe Vault* for storing essential shell commands.  
 
 ---
 
 ## ✨ Key Features & Benefits  
-- ⚡ **Zero-Setup Demo** → Works on Windows, macOS, or Linux using simple environment variables.  
-- 🧠 **Intelligent Assistance** → Real-time web search, code explanations, and file summarization.  
-- 🛠️ **Developer Productivity** → Automates creation and explanation of complex Linux/CLI commands.  
+- ⚡ *PyPI Ready* → Install globally and run from any terminal session.
+- ⚡ *Zero-Setup Demo* → Works on Windows, macOS, or Linux using simple environment variables.  
+- 🧠 *Intelligent Assistance* → Real-time web search, code explanations, and file summarization.  
+- 🛠️ *Developer Productivity* → Automates creation and explanation of complex Linux/CLI commands.  
 
 ---
 ## 💡 AI Analysis & Generation Features
@@ -36,28 +37,37 @@ It combines the intelligence of the **Gemini API** for analysis and code generat
 ## 🛠️ Project Setup (Windows/VS Code Optimized)  
 
 ### 1️⃣ API Key Configuration (Crucial!)  
-You must obtain a Gemini API Key from **Google AI Studio** and set it as an environment variable named `GEMINI_API_KEY`.  
+You must obtain a Gemini API Key from *Google AI Studio* and set it as an environment variable named GEMINI_API_KEY.  
 
-💻 **Setting the Environment Variable:**  
-Run the command corresponding to your operating system **before** running the Python script.  
+💻 *Setting the Environment Variable:*  
+Run the command corresponding to your operating system *before* running the Python script.  
 
 | Operating System | Command |
 |------------------|---------|
-| 🪟 Windows PowerShell / VS Code | ```powershell $env:GEMINI_API_KEY='YOUR_KEY_HERE' ``` |
-| 🍎 macOS / 🐧 Linux (Bash/Zsh) | ```bash export GEMINI_API_KEY='YOUR_KEY_HERE' ``` |
+| 🪟 Windows PowerShell / VS Code | powershell $env:GEMINI_API_KEY='YOUR_KEY_HERE'  |
+| 🍎 macOS / 🐧 Linux (Bash/Zsh) | bash export GEMINI_API_KEY='YOUR_KEY_HERE'  |
 
-> 🔑 Replace `YOUR_KEY_HERE` with your actual API key. The quotes are important!  
-
----
-
-### 2️⃣ Install Dependencies  
-- Install in editable mode
-  #### pip install -e .
-- Launch the CLI
-  #### ai-assistant
+> 🔑 Replace YOUR_KEY_HERE with your actual API key. The quotes are important!  
 
 ---
 
-### Gemini api is used in this 
+### 2️⃣INSTALLATION
 
+### 📦 Method 1: Via PyPI (Recommended)
+- Install the specific version directly from the Python Package Index:
+  -- pip install ai-assistant-cli==0.1.0
 
+### 🛠️ Method 2: From Source (For Developers)
+- If you want to modify the code or contribute, clone the repository and install it in editable mode:
+# Clone the repository
+git clone [https://github.com/yourusername/AI-Assistant-Command-Generator-CLI.git](https://github.com/yourusername/AI-Assistant-Command-Generator-CLI.git)
+
+# Navigate to the folder
+cd AI-Assistant-Command-Generator-CLI
+
+# Install locally
+pip install -e .
+
+---
+
+### Gemini api is used in this
