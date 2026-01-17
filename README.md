@@ -59,14 +59,14 @@ Run the command corresponding to your operating system *before* running the Pyth
 
 ### 🛠️ Method 2: From Source (For Developers)
 - If you want to modify the code or contribute, clone the repository and install it in editable mode:
-### Clone the repository
-git clone [https://github.com/yourusername/AI-Assistant-Command-Generator-CLI.git](https://github.com/yourusername/AI-Assistant-Command-Generator-CLI.git)
+    ### Clone the repository
+    git clone [https://github.com/yourusername/AI-Assistant-Command-Generator-CLI.git](https://github.com/yourusername/AI-Assistant-Command-Generator-CLI.git)
 
-### Navigate to the folder
-cd AI-Assistant-Command-Generator-CLI
+    ### Navigate to the folder
+    cd AI-Assistant-Command-Generator-CLI
 
-### Install locally
-pip install -e .
+    ### Install locally
+    pip install -e .
 
 ---
 
