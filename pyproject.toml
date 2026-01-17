@@ -3,31 +3,21 @@ requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "ai-assistant-command-generator"
+name = "ai-assistant-cli"
 version = "0.1.0"
-description = "A menu-driven CLI using Gemini API for command generation, file analysis, and recipe management."
+description = "AI-powered CLI assistant using Gemini API"
 readme = "README.md"
-authors = [{ name="Your Name", email="your.email@example.com" }]
-license = { text="MIT" }
-requires-python = ">=3.9"
-classifiers = [
-    "Programming Language :: Python :: 3",
-    "License :: OSI Approved :: MIT License",
-    "Operating System :: OS Independent",
-    "Intended Audience :: Developers",
-    "Topic :: Software Development :: Code Generators",
-]
+license = {text = "MIT"}
+authors = [{name = "Ruchira"}]
+
 dependencies = [
     "requests",
-    "pymupdf",
+    "PyMuPDF",
     "python-docx",
     "openpyxl",
     "python-pptx",
-    "pillow",
+    "Pillow"
 ]
 
 [project.scripts]
-ai-assistant = "ai_assistant.cli:main_menu"
-
-[tool.setuptools.packages.find]
-where = ["src"]
+ai-assistant = "ai_assistant.cli:main"
