@@ -51,14 +51,13 @@ Run the command corresponding to your operating system **before** running the Py
 ---
 
 ### 2️⃣ Install Dependencies  
-- Install all required packages for AI communication and file handling:  
-   - pip install requests PyMuPDF python-docx openpyxl python-pptx Pillow
-
-### 3️⃣ Run the Assistant
-- Execute the script directly from your terminal:
-   - python ai_assistant_cli.py
+- Install in editable mode
+  #### pip install -e .
+- Launch the CLI
+  #### ai-assistant
 
 ---
 
 ### Gemini api is used in this 
+
 
