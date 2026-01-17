@@ -2,8 +2,7 @@ import os
 import base64
 from io import BytesIO
 from typing import Tuple
-
-import fitz  # PyMuPDF
+import pymupdf as fitz
 from PIL import Image
 
 
