@@ -1,18 +1,43 @@
-import fitz
-from PIL import Image
-from io import BytesIO
+import os
 import base64
+from io import BytesIO
+from typing import Tuple
 
-def extract_text(file_path):
-    if file_path.endswith(".pdf"):
-        with fitz.open(file_path) as pdf:
-            return "".join(p.get_text() for p in pdf)
+import fitz  # PyMuPDF
+from PIL import Image
 
-    if file_path.endswith((".jpg", ".png")):
-        img = Image.open(file_path)
-        buf = BytesIO()
-        img.save(buf, format="JPEG")
-        return base64.b64encode(buf.getvalue()).decode()
 
-    with open(file_path, "r", errors="ignore") as f:
-        return f.read()
+def extract_text(path: str) -> Tuple[str, str | None]:
+    """
+    Extract content from a local file.
+    Returns (content, error)
+    """
+
+    if not os.path.exists(path):
+        return "", "File does not exist"
+
+    ext = os.path.splitext(path)[1].lower()
+
+    try:
+        # ---------- PDF ----------
+        if ext == ".pdf":
+            text = []
+            with fitz.open(path) as pdf:
+                for page in pdf:
+                    text.append(page.get_text())
+            return "\n".join(text), None
+
+        # ---------- IMAGE ----------
+        if ext in (".jpg", ".jpeg", ".png"):
+            img = Image.open(path)
+            buf = BytesIO()
+            img.save(buf, format="JPEG")
+            encoded = base64.b64encode(buf.getvalue()).decode()
+            return encoded, None
+
+        # ---------- TEXT ----------
+        with open(path, "r", encoding="utf-8", errors="ignore") as f:
+            return f.read(), None
+
+    except Exception as e:
+        return "", str(e)
